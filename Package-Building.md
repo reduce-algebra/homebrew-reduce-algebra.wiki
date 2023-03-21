@@ -1,1 +1,2 @@
-* Coming soon!
+* [**REDUCE 6547** - x86_64 - macOS 13 Ventura - Darwin 22.3.0](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6547-x86_64-mac_13_ventura-darwin22.3.0/Reduce_6547-x86_64-mac_13_ventura-darwin22.3.0.dmg)
+  * **2023-03-21** - 60 MiB - DMG  (*Built with* [*Localbrew*](https://github.com/johnsonjh/localbrew))
