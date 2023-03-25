@@ -4,8 +4,9 @@
 
 | Release | macOS | Platform | CPU | Size | Build Date |
 | -:| -:| -:|:- | -:|:- |
+| [**REDUCE 6550**](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6550-x86_64-mac_10.13_highsierra-darwin17.7.0/Reduce_6550-x86_64-mac_10.13_highsierra-darwin17.7.0.dmg) | 10.13 | Intel (x86_64) | Core 2 | 62 MiB | 2023-03-25 |
 | [**REDUCE 6547**](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6547-x86_64-mac_13_ventura-darwin22.3.0/Reduce_6547-x86_64-mac_13_ventura-darwin22.3.0.dmg) | 13.0 | Intel (x86_64) | Penryn | 60 MiB | 2023-03-21 |
-| [**REDUCE 6547**](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6547-x86_64-mac_10.13_highsierra-darwin17.7.0/Reduce_6547-x86_64-mac_10.13_highsierra-darwin17.7.0.dmg) | 10.13 | Intel (x86_64) | Core 2 | 62 MiB | 2023-03-24 | 
+| [**REDUCE 6547**](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6547-x86_64-mac_10.13_highsierra-darwin17.7.0/Reduce_6547-x86_64-mac_10.13_highsierra-darwin17.7.0.dmg) | 10.13 | Intel (x86_64) | Generic | 62 MiB | 2023-03-24 | 
 
 ## About Binary Packages
 
