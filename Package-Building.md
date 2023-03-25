@@ -10,7 +10,7 @@
 ## About Binary Packages
 
 * These packages are built using [Homebrew](https://brew.sh/) (in a [Localbrew](https://github.com/johnsonjh/localbrew) environment.)
-* Homebrew is **not required** to run these binary packages.
+* Homebrew is **not required** for users to run these binary packages.
 
 ## Building Binary Packages
 
