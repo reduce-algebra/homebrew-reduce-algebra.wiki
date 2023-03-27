@@ -11,6 +11,7 @@
 
 ## About Binary Packages
 
+* Packages for older macOS releases should run on newer operating systems, possibly with reduced performance.
 * These packages are built using [Homebrew](https://brew.sh/) (in a [Localbrew](https://github.com/johnsonjh/localbrew) environment.)
 * Homebrew is **not required** for users to run these binary packages.
 
