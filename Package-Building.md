@@ -34,6 +34,6 @@
   operating system, to ensure portability.  If you are *not* using
   Localbrew, any dependencies that are *not* installed from bottles
   may not be portable.  Consider using a utility such as
-  [efx86exts](https://github.com/pkgw/elfx86exts) to verify binary
+  [elfx86exts](https://github.com/pkgw/elfx86exts) to verify binary
   compatibility with the intended target processor before
   distributing your packages.
