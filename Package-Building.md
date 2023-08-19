@@ -4,6 +4,8 @@
 
 | Release | macOS | Platform | CPU | Size | Build Date |
 | -:| -:| -:|:- | -:|:- |
+| [**REDUCE&nbsp;6589**](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6589-x86_64-mac_13_ventura-darwin22.6.0/Reduce_6589-x86_64-mac_13_ventura-darwin22.6.0.dmg) | 13.0 | Intel&nbsp;(x86_64) | Penryn | 57&nbsp;MiB | 2023-08-19 |
+| [**REDUCE&nbsp;6589**](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6589-x86_64-mac_10.13_highsierra-darwin17.7.0/Reduce_6589-x86_64-mac_10.13_highsierra-darwin17.7.0.dmg) | 10.13 | Intel&nbsp;(x86_64) | Core&nbsp;2 | 60&nbsp;MiB | 2023-04-25 |
 | [**REDUCE&nbsp;6553**](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6553-x86_64-mac_13_ventura-darwin22.4.0/Reduce_6553-x86_64-mac_13_ventura-darwin22.4.0.dmg) | 13.0 | Intel&nbsp;(x86_64) | Penryn | 57&nbsp;MiB | 2023-04-25 |
 | [**REDUCE&nbsp;6553**](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6553-x86_64-mac_10.13_highsierra-darwin17.7.0/Reduce_6553-x86_64-mac_10.13_highsierra-darwin17.7.0.dmg) | 10.13 | Intel&nbsp;(x86_64) | Core&nbsp;2 | 60&nbsp;MiB | 2023-04-25 |
 | [**REDUCE&nbsp;6550**](https://github.com/reduce-algebra/homebrew-reduce-algebra/releases/download/Reduce_6550-x86_64-mac_13_ventura-darwin22.3.0/Reduce_6550-x86_64-mac_13_ventura-darwin22.3.0.dmg) | 13.0 | Intel&nbsp;(x86_64) | Penryn | 60&nbsp;MiB | 2023-03-25 |
